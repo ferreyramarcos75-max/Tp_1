@@ -1,5 +1,7 @@
 # Trabajo Practico de Programacion APP
 
+## Ferreyra Marcos, Joel Oña y Calmejane Nelson
+
 ## ¿Cuales son los principales sistemas opertivos para moviles en la actulidad?
 
  Los principales son Android (Desarrolado por google) e iOS (desarrollado por Apple). Juntos dominan casi el 100% del mercado global, siendo Android el lider en cuota mercado por su diversisdad de dispositivos, mientras que iOS se destaca por su integracion exclusiva en el Iphone.
